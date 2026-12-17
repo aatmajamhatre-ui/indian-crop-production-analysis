@@ -99,7 +99,7 @@ crop production/
 | Field | Details |
 |-------|---------|
 | **Name** | Area, Production, Yield (APY) — Indian Agriculture |
-| **Source** | [Add dataset link here] |
+| **Source** | https://www.kaggle.com/datasets/akshatgupta7/crop-yield-in-indian-states-dataset?resource=download |
 | **Rows** | ~246,091 |
 | **Columns** | State, District, Crop, Crop_Year, Season, Area, Production, Yield |
 | **Coverage** | Multiple Indian states, years ~2000–2020, all major crops and seasons |
